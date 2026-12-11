@@ -1,2 +1,2 @@
 # Practice
-This is just of the practice
+This not a practice mister
